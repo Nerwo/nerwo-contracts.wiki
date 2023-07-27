@@ -12,3 +12,8 @@
 - USDC
 - TrueUSD
 - DAI
+
+## SDK
+
+- param for filtering the platform (must be indexable)
+- meta calldata only string, json (define structure)
