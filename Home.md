@@ -3,8 +3,8 @@
 - arbitration settings only in initializer, feeTimeout constant -> 1 week
 - max fee 20%, but setting enabled
 - add admin only function to receive ether
-- add support native token?
-- sdk?
+- add support native token
+- sdk (v2)
 
 ## Initial Supported Tokens
 
