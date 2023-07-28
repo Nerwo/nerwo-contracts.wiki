@@ -11,7 +11,6 @@
 - USDT
 - USDC
 - TrueUSD
-- DAI
 
 ## SDK
 
